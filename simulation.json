@@ -1,0 +1,734 @@
+{
+  "boards": [
+    {
+      "id": "E1",
+      "day": 1,
+      "description": "A, B and C started.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "day": 2,
+      "description": "C blocked pending DBA schema approval.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "DBA schema approval",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "day": 3,
+      "description": "B entered review; D started.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Code Review",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "DBA schema approval",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "In Development",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "day": 4,
+      "description": "C unblocked; B entered integration test.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Integration Test",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "In Development",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "day": 5,
+      "description": "Mock payment timeout exposed duplicate orders. Defect linked to A; retry handling reworked.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Integration Test",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "In Development",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "day": 6,
+      "description": "B done; D entered review.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 6
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "Code Review",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "day": 7,
+      "description": "D returned for warehouse terminology changes. C entered review (assumed transition).",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "In Development",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 6
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "Code Review",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "In Development",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "day": 8,
+      "description": "A done after idempotency fix; C waited one day in review.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 8
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 6
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "Code Review",
+          "blocked": "Single reviewer wait",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "In Development",
+          "blocked": "",
+          "start": 3,
+          "end": 0
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "day": 9,
+      "description": "D done; C review wait ended and integration started.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 8
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 6
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "Integration Test",
+          "blocked": "",
+          "start": 1,
+          "end": 0
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "Done",
+          "blocked": "",
+          "start": 3,
+          "end": 9
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "day": 10,
+      "description": "C done; E remained unstarted and moves to Sprint 2.",
+      "stories": [
+        {
+          "id": "A",
+          "name": "Order persistence",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 8
+        },
+        {
+          "id": "B",
+          "name": "Cart & checkout UI",
+          "sp": 5,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 6
+        },
+        {
+          "id": "C",
+          "name": "Inventory reservation API",
+          "sp": 8,
+          "status": "Done",
+          "blocked": "",
+          "start": 1,
+          "end": 10
+        },
+        {
+          "id": "D",
+          "name": "Order tracking status",
+          "sp": 3,
+          "status": "Done",
+          "blocked": "",
+          "start": 3,
+          "end": 9
+        },
+        {
+          "id": "E",
+          "name": "Support order lookup",
+          "sp": 3,
+          "status": "Backlog",
+          "blocked": "",
+          "start": 0,
+          "end": 0
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "E1",
+      "day": 1,
+      "description": "A, B and C started.",
+      "log": [
+        "A: Backlog > In Development",
+        "B: Backlog > In Development",
+        "C: Backlog > In Development"
+      ]
+    },
+    {
+      "id": "E2",
+      "day": 2,
+      "description": "C blocked pending DBA schema approval.",
+      "log": [
+        "C: blocked - DBA schema approval"
+      ]
+    },
+    {
+      "id": "E3",
+      "day": 3,
+      "description": "B entered review; D started.",
+      "log": [
+        "B: In Development > Code Review",
+        "D: Backlog > In Development"
+      ]
+    },
+    {
+      "id": "E4",
+      "day": 4,
+      "description": "C unblocked; B entered integration test.",
+      "log": [
+        "C: unblocked",
+        "B: Code Review > Integration Test"
+      ]
+    },
+    {
+      "id": "E5",
+      "day": 5,
+      "description": "Mock payment timeout exposed duplicate orders. Defect linked to A; retry handling reworked.",
+      "log": [
+        "A: In Development > In Development"
+      ]
+    },
+    {
+      "id": "E6",
+      "day": 6,
+      "description": "B done; D entered review.",
+      "log": [
+        "B: Integration Test > Done",
+        "D: In Development > Code Review"
+      ]
+    },
+    {
+      "id": "E7",
+      "day": 7,
+      "description": "D returned for warehouse terminology changes. C entered review (assumed transition).",
+      "log": [
+        "D: Code Review > In Development",
+        "C: In Development > Code Review"
+      ]
+    },
+    {
+      "id": "E8",
+      "day": 8,
+      "description": "A done after idempotency fix; C waited one day in review.",
+      "log": [
+        "A: In Development > Done",
+        "C: blocked - Single reviewer wait"
+      ]
+    },
+    {
+      "id": "E9",
+      "day": 9,
+      "description": "D done; C review wait ended and integration started.",
+      "log": [
+        "D: In Development > Done",
+        "C: unblocked",
+        "C: Code Review > Integration Test"
+      ]
+    },
+    {
+      "id": "E10",
+      "day": 10,
+      "description": "C done; E remained unstarted and moves to Sprint 2.",
+      "log": [
+        "C: Integration Test > Done"
+      ]
+    }
+  ],
+  "daily": [
+    {
+      "day": 1,
+      "remaining": 24,
+      "wip": 3,
+      "blocked": 0,
+      "ideal": 21.6
+    },
+    {
+      "day": 2,
+      "remaining": 24,
+      "wip": 3,
+      "blocked": 1,
+      "ideal": 19.2
+    },
+    {
+      "day": 3,
+      "remaining": 24,
+      "wip": 4,
+      "blocked": 1,
+      "ideal": 16.8
+    },
+    {
+      "day": 4,
+      "remaining": 24,
+      "wip": 4,
+      "blocked": 0,
+      "ideal": 14.4
+    },
+    {
+      "day": 5,
+      "remaining": 24,
+      "wip": 4,
+      "blocked": 0,
+      "ideal": 12
+    },
+    {
+      "day": 6,
+      "remaining": 19,
+      "wip": 3,
+      "blocked": 0,
+      "ideal": 9.6
+    },
+    {
+      "day": 7,
+      "remaining": 19,
+      "wip": 3,
+      "blocked": 0,
+      "ideal": 7.2
+    },
+    {
+      "day": 8,
+      "remaining": 14,
+      "wip": 2,
+      "blocked": 1,
+      "ideal": 4.8
+    },
+    {
+      "day": 9,
+      "remaining": 11,
+      "wip": 1,
+      "blocked": 0,
+      "ideal": 2.4
+    },
+    {
+      "day": 10,
+      "remaining": 3,
+      "wip": 0,
+      "blocked": 0,
+      "ideal": 0
+    }
+  ],
+  "stories": [
+    {
+      "id": "A",
+      "name": "Order persistence",
+      "sp": 5,
+      "status": "Done",
+      "blocked": "",
+      "start": 1,
+      "end": 8
+    },
+    {
+      "id": "B",
+      "name": "Cart & checkout UI",
+      "sp": 5,
+      "status": "Done",
+      "blocked": "",
+      "start": 1,
+      "end": 6
+    },
+    {
+      "id": "C",
+      "name": "Inventory reservation API",
+      "sp": 8,
+      "status": "Done",
+      "blocked": "",
+      "start": 1,
+      "end": 10
+    },
+    {
+      "id": "D",
+      "name": "Order tracking status",
+      "sp": 3,
+      "status": "Done",
+      "blocked": "",
+      "start": 3,
+      "end": 9
+    },
+    {
+      "id": "E",
+      "name": "Support order lookup",
+      "sp": 3,
+      "status": "Backlog",
+      "blocked": "",
+      "start": 0,
+      "end": 0
+    }
+  ]
+}
